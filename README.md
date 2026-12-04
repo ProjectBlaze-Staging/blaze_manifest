@@ -17,8 +17,8 @@ export LC_ALL=C
 # Sync device/vendor/kernel trees (ProjectBlaze-Devices 17.0 -> LineageOS lineage-24.0 fallback)
 breakfast <device>
 # Or invoke explicitly with either prefix:
-# lunch blaze_<device>-cp3a-userdebug
-# lunch lineage_<device>-cp3a-userdebug
+# lunch blaze_<device>-cp2a-userdebug
+# lunch lineage_<device>-cp2a-userdebug
 
 m blaze -j$(nproc --all)
 ```
@@ -40,7 +40,7 @@ export LC_ALL=C
 export BLAZE_BUILD_VARIANT=litegapps
 export GMS_MAKEFILE=gms_minimal.mk
 export WITH_GMS=true
-lunch blaze_<device>-cp3a-userdebug
+lunch blaze_<device>-cp2a-userdebug
 m blaze -j$(nproc --all)
 ```
 
@@ -57,7 +57,7 @@ repo sync -c --no-clone-bundle --no-tags --optimized-fetch --prune --force-sync 
 
 source build/envsetup.sh
 export LC_ALL=C
-lunch blaze_gsi_arm64-cp3a-userdebug
+lunch blaze_gsi_arm64-cp2a-userdebug
 m systemimage -j$(nproc --all)
 ```
 
