@@ -29,7 +29,8 @@ m blaze -j$(nproc --all)
 > - `WITH_GMS=true`: enables `GoogleWeather` alongside your authorized `vendor/gapps` / `vendor/partner_gms` tree (Blaze does not redistribute proprietary Google APKs).
 
 > **QS Flags**
-> - `if you want to choose ColorCC quick setting as defult add this flag into your ´device.mk´
+> - If you want to choose ColorCC quick settings as default, add `USE_ColorCC_QS := true` into your `device.mk` (`ro.blaze.default_qs=colorcc`).
+> - By default, RisingOS quick settings is enabled with `USE_RISING_QS ?= true` (`ro.blaze.default_qs=rising`). Only one of the two flags can be `true` at a time, and both panels remain compiled in.
 
 ```bash
 : "${PARTNER_GMS_URL:?Set PARTNER_GMS_URL to the authorized partner repository}"
