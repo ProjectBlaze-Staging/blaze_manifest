@@ -23,11 +23,13 @@ breakfast <device>
 m blaze -j$(nproc --all)
 ```
 
+
 > **Maintainer Flags**
 > - `RELEASE_TYPE=OFFICIAL`: marks build `OFFICIAL` (`BLAZE_BUILD_TYPE`) and enables ProjectBlaze `Updater` pointing to `ProjectBlaze-Devices/official_devices` (`17.0/API/updater/{device}.json`). Default builds are `UNOFFICIAL`.
 > - `WITH_GMS=true`: enables `GoogleWeather` alongside your authorized `vendor/gapps` / `vendor/partner_gms` tree (Blaze does not redistribute proprietary Google APKs).
 
-### LiteGApps / Partner GMS variant
+> **QS Flags**
+> - `if you want to choose ColorCC quick setting as defult add this flag into your´
 
 ```bash
 : "${PARTNER_GMS_URL:?Set PARTNER_GMS_URL to the authorized partner repository}"
